@@ -1,0 +1,1 @@
+I asked my model for Monday motivation and it returned an empty string with a 200 OK.
